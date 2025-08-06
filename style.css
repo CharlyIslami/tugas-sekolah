@@ -1,0 +1,81 @@
+body {
+  background-color: lightblue;
+}
+
+.kotak {
+  width: 90%;
+  height: 100%;
+  background-color: white;
+  margin: auto;
+}
+
+.pariwisata img {
+  width: 100%;
+  height: 300px;
+}
+
+.navbar {
+  background-color: #0066cc;
+  color: white;
+  padding-bottom: 8px;
+}
+
+.navbar .nav-links a {
+  color: white;
+  display: inline-block;
+  margin-left: 20px;
+  text-decoration: none;
+  padding: 20px 30px;
+}
+
+.navbar .nav-links a:hover {
+  text-decoration: underline;
+
+}
+
+.tempat-tempat {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.card {
+  background-color: lightblue;
+  border-radius: 10px;
+  width: 300px;
+  padding: 15px;
+  box-sizing: border-box;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin-top: 10px;
+  font-size: 20px;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: #1d3557;
+  color: white;
+  margin: 0 auto;
+  border-radius: 10px;
+  max-width: 1000px;
+  
+}
+
+
